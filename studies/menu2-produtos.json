@@ -238,7 +238,7 @@
     "identification": {
       "enabled": true,
       "title": "Seus dados",
-      "text": "Precisamos saber quem está respondendo para o sorteio. Usamos estes dados só para identificar sua participação e falar com você se for sorteado."
+      "text": "Precisamos saber quem está respondendo para o sorteio de vouchers do iFood. Usamos estes dados só para identificar sua participação e falar com você se for sorteado."
     },
     "internalOrigins": [
       "stakeholders",
@@ -366,12 +366,12 @@
     "thanks": {
       "title": "Obrigado pela participação!",
       "text": "Suas respostas foram enviadas ao time de Experiência do Usuário da Akad. Elas vão ajudar a deixar o menu do Portal mais fácil de usar.",
-      "incentive": "",
+      "incentive": "**Você está concorrendo a vouchers do iFood!** 🎉 Como você se identificou no começo, sua participação já está valendo para o sorteio. Vamos avisar quem for sorteado pelo e-mail informado.",
       "interviewOptIn": true,
       "optInText": "Topa uma conversa de 30 minutos? Queremos entender melhor como você usa o Portal. Se quiser participar, deixe seu celular abaixo. Ele será usado só para combinarmos a conversa.",
       "optInConsent": "Concordo que a Akad use meu celular só para me convidar para a entrevista desta pesquisa."
     }
   },
   "createdAt": "2026-11-24T12:00:00Z",
-  "updatedAt": "2026-11-27T19:30:00.000Z"
+  "updatedAt": "2026-12-01T15:00:00.000Z"
 }
