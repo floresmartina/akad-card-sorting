@@ -8,5 +8,11 @@
       "menu2-produtos",
       "menu2-ferramentas"
     ]
+  },
+  "weights": {
+    "menu-2-0": {
+      "menu2-produtos": 1,
+      "menu2-ferramentas": 0
+    }
   }
 }
