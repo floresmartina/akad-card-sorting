@@ -225,7 +225,7 @@
       "enabled": true,
       "title": "Ajude a melhorar o menu do Portal Akad",
       "text": "Queremos entender como você procura os seguros da Akad na hora de cotar. Você vai organizar uma lista de produtos do jeito que faz sentido para você.\n\nNão existe resposta certa ou errada: o que importa é como você pensa.",
-      "minutes": 12
+      "minutes": 7
     },
     "consent": {
       "enabled": true,
@@ -373,5 +373,5 @@
     }
   },
   "createdAt": "2026-11-24T12:00:00Z",
-  "updatedAt": "2026-12-01T15:00:00.000Z"
+  "updatedAt": "2026-12-08T15:00:00.000Z"
 }
